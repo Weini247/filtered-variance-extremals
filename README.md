@@ -50,6 +50,10 @@ python -B -m unittest discover -s tests -v
 
 The first command checks source, PDF, checker and certificate digests. The next two verify the same saved subdivision and active-set plan by two exact implementations. The main replay covers 21 maximal chambers and all 15 matchings, with the dominant chamber handled analytically. It checks 300 root cases, 1,854 nodes, 1,077 terminal certificates and 34 tight directions using arithmetic in $\mathbb Q(\sqrt2)$. The tests exercise the Python reference recursions and full-history validation on fixed examples. They are separate from the finite proof. The guide includes the optional geometry replay and figure-rendering commands.
 
+## Used in practice
+
+The admissible-law framework is applied in [verifiable-backtesting-themis](https://github.com/Weini247/verifiable-backtesting-themis). There it underpins a prospective calibration alarm for forecasts whose maturity intervals overlap on a rolling daily grid. That application uses only the general upper bound $V^\star\le U$, which needs no laminarity, together with a chain decomposition, a chained Chernoff bound and an alpha-spending schedule. The sharp laminar constants of this repository give lower bounds $V^\star\ge cU$ and are deliberately not used as variance ceilings. The application makes no claim about markets.
+
 ## Connections and attribution
 
 The fair-sign root step uses conditional convex order and comonotone maximization. The depth-two constant uses the classical sharp real Khintchine inequality. Hausmann–Rodriguez classified the equivalent polygon-length chamber arrangement. Fang–Wang's Theorem 1 establishes the related four-coordinate Rademacher profile at fixed distance. The variance ratio studied here also depends on the matching and the outer weight. The manuscript gives the primary references and compares the optimization domains.
